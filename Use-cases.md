@@ -1,0 +1,3 @@
+I want data for this...
+
+* bounding box for this temporal range and spatial resolution
